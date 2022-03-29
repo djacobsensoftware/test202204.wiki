@@ -21,3 +21,10 @@ Can I link to
 Does it support H4?
 
 #### Title 4
+
+And now a table
+|col1 | Col 2 | col 3|
+--- | --- | ---
+|Bob| friend| meh|
+|Jill| ex | wooza|
+|Jack|collegue|ugh|
