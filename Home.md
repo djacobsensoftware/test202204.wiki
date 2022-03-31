@@ -4,6 +4,9 @@ Welcome to the test202204 wiki!
 * list1
 * List 1
 
+And an image:
+![test GP](https://github.com/djacobsensoftware/test202204/blob/main/George_the_amazing_guinea_pig.jpg)
+
 1. sasd
 1. 2sadsa
 
